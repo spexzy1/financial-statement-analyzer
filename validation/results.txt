@@ -1,0 +1,27 @@
+CLEAN FILES (held-out, as filed with the SEC)
+  Add-up checks run: 781. False alarms: 0 (0.00%).
+  Trend flags to review: 149 over 36 company-years (4.1 each). Simple checks: 626 (17.4 each).
+
+ONE WRONG CELL: tool caught 408/408 (100.0%), simple checks 170/408 (41.7%)
+  balance_broken                 tool   45/45 (100.0%)   simple    36/45 (80.0%)
+  receivables_up_40pct           tool   29/29 (100.0%)   simple    20/29 (69.0%)
+  sign_flipped                   tool   44/44 (100.0%)   simple    27/44 (61.4%)
+  subtotal_blank                 tool   44/44 (100.0%)   simple      4/44 (9.1%)
+  debt_up_70pct                  tool   22/22 (100.0%)   simple    14/22 (63.6%)
+  digits_swapped                 tool   45/45 (100.0%)   simple    13/45 (28.9%)
+  unit_slip                      tool   45/45 (100.0%)   simple    26/45 (57.8%)
+  years_swapped                  tool   45/45 (100.0%)   simple    15/45 (33.3%)
+  last_year_repeated             tool   44/44 (100.0%)   simple    13/44 (29.5%)
+  closing_cash_wrong             tool   45/45 (100.0%)   simple      2/45 (4.4%)
+  When an add-up check failed, the first suggestion was the right cell: 390/408 (95.6%)
+
+DISGUISED (all totals still add up): tool caught 69/101 (68.3%), simple checks 56/101 (55.4%)
+  fake_sales                     tool    22/24 (91.7%)   simple    21/24 (87.5%)
+  inflated_inventory             tool    14/15 (93.3%)   simple    11/15 (73.3%)
+  expenses_capitalized           tool   12/12 (100.0%)   simple    10/12 (83.3%)
+  short_term_debt_hidden         tool      0/12 (0.0%)   simple     3/12 (25.0%)
+  bills_not_recorded             tool     9/11 (81.8%)   simple     6/11 (54.5%)
+  loan_shown_as_operating_cash   tool    12/27 (44.4%)   simple     5/27 (18.5%)
+  size 2% of revenue: 19/36 (52.8%)
+  size 5% of revenue: 23/33 (69.7%)
+  size 10% of revenue: 27/32 (84.4%)

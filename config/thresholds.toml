@@ -1,0 +1,38 @@
+# Every threshold the tool uses. Change a number here and re-run; no code changes needed.
+
+[integrity]
+# Statements are printed in whole thousands or millions, so totals can be off by rounding.
+# Allowed gap = rounding_per_line x number of lines added (never less than 1 unit).
+rounding_per_line = 0.5
+# Extra slack as a share of the total. 0 means "it must add up". The build guide suggested 0.005.
+relative = 0.0
+
+[swing]
+# Flag a year-over-year move only if it is large in percent AND large in money.
+default_pct = 0.35
+relative_to_sales = true     # ignore moves that simply keep pace with revenue
+min_share_of_base = 0.02     # money test: move / total assets (balance sheet) or / revenue (flows)
+
+[swing.items]                # lines that normally move a lot get a higher bar
+cash = 0.50
+st_investments = 0.50
+short_term_debt = 0.50
+long_term_debt = 0.40
+receivables = 0.30
+inventories = 0.30
+payables = 0.30
+
+[divergence]                 # one line growing much faster than the line that should drive it
+gap_pct = 0.20               # growth gap in percentage points
+min_excess = 0.01            # excess amount / revenue
+
+[quality]
+cash_conversion_min = 0.60   # operating cash flow / net income
+accruals_max = 0.10          # (net income - operating cash flow) / average total assets
+gross_margin_move = 0.03     # change in gross margin, percentage points
+opex_ratio_move = 0.02       # change in operating expenses / revenue, percentage points
+current_ratio_drop = 0.30    # fall in current ratio, as a share of last year's
+debt_to_equity_rise = 0.50   # rise in debt / equity, as a share of last year's
+unexplained_equity = 0.03    # retained earnings move not explained by income and payouts / total assets
+debt_shift = 0.05            # fall in short-term debt as a share of all debt, percentage points
+unexplained_cash = 0.05      # rise in operating cash not explained by profit or depreciation / revenue

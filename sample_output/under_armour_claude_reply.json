@@ -1,0 +1,190 @@
+{
+  "flags": [
+    {
+      "flag_ref": "F01",
+      "plain_english": "Under Armour reported a 2015 profit of 232,573 while its operations used 44,104 of cash.",
+      "plausible_benign_explanations": [
+        "Fast growth tied up cash in receivables and inventory"
+      ],
+      "plausible_concerning_explanations": [
+        "Sales were recorded before customers were due to pay"
+      ],
+      "severity": "high",
+      "follow_up_question": "What are the main items between net income and operating cash flow in 2015?"
+    },
+    {
+      "flag_ref": "F02",
+      "plain_english": "Payables rose 104% in 2016 against a 26% rise in cost of goods sold.",
+      "plausible_benign_explanations": [
+        "Supplier terms were extended, or large purchases landed near year end"
+      ],
+      "plausible_concerning_explanations": [
+        "Payments were held back to lift year-end cash, which would also help explain F12"
+      ],
+      "severity": "medium",
+      "follow_up_question": "How much of the year-end payables balance was past due?"
+    },
+    {
+      "flag_ref": "F03",
+      "plain_english": "Goodwill rose from 123,256 to 585,181 in 2015, which points to acquisitions.",
+      "plausible_benign_explanations": [
+        "Businesses were bought during the year"
+      ],
+      "plausible_concerning_explanations": [
+        "The price paid may not be earned back, which would lead to a write-down"
+      ],
+      "severity": "low",
+      "follow_up_question": "What was acquired, and what were the results of the last impairment test?"
+    },
+    {
+      "flag_ref": "F04",
+      "plain_english": "Payables fell 5% in 2015 although cost of goods sold rose 31%.",
+      "plausible_benign_explanations": [
+        "Suppliers were paid faster, or purchases came earlier in the year"
+      ],
+      "plausible_concerning_explanations": [
+        "Some year-end invoices were not recorded"
+      ],
+      "severity": "medium",
+      "follow_up_question": "Can you share invoices received in the first weeks of the next year, to test the cut-off?"
+    },
+    {
+      "flag_ref": "F05",
+      "plain_english": "Receivables rose 55% in 2015, about twice the 28% rise in revenue.",
+      "plausible_benign_explanations": [
+        "More sales to large wholesale customers on longer terms"
+      ],
+      "plausible_concerning_explanations": [
+        "Shipments were moved earlier to reach a sales target"
+      ],
+      "severity": "high",
+      "follow_up_question": "What share of fourth-quarter sales shipped in the last two weeks of the year?"
+    },
+    {
+      "flag_ref": "F06",
+      "plain_english": "The gap appeared again in 2016: receivables rose 44% while revenue rose 22%.",
+      "plausible_benign_explanations": [
+        "The customer mix kept shifting toward longer payment terms"
+      ],
+      "plausible_concerning_explanations": [
+        "Sales kept being pulled forward from the next period, as in F05"
+      ],
+      "severity": "high",
+      "follow_up_question": "Can you share a receivables aging for both years, and any changes to payment terms?"
+    },
+    {
+      "flag_ref": "F07",
+      "plain_english": "Cash flow beyond profit and depreciation improved from -9.5% to -2.0% of revenue in 2016.",
+      "plausible_benign_explanations": [
+        "Working capital returned to normal after a heavy year"
+      ],
+      "plausible_concerning_explanations": [
+        "The improvement came mostly from paying suppliers later (see F02)"
+      ],
+      "severity": "medium",
+      "follow_up_question": "How much of the 2016 improvement came from payables?"
+    },
+    {
+      "flag_ref": "F08",
+      "plain_english": "Operating cash flow went from 219,033 in 2014 to an outflow of 44,104 in 2015.",
+      "plausible_benign_explanations": [
+        "Inventory was built ahead of expected sales"
+      ],
+      "plausible_concerning_explanations": [
+        "Reported growth did not bring in cash (see F01 and F05)"
+      ],
+      "severity": "high",
+      "follow_up_question": "When did management expect the cash to come back?"
+    },
+    {
+      "flag_ref": "F09",
+      "plain_english": "Long-term debt rose 144% in 2015.",
+      "plausible_benign_explanations": [
+        "Borrowing paid for acquisitions, which fits F03"
+      ],
+      "plausible_concerning_explanations": [
+        "Borrowing also covered the operating cash outflow in F08"
+      ],
+      "severity": "medium",
+      "follow_up_question": "What was each new loan used for, and what covenants came with it?"
+    },
+    {
+      "flag_ref": "F10",
+      "plain_english": "Capital spending rose from 140,528 to 298,928 in 2015.",
+      "plausible_benign_explanations": [
+        "New stores, warehouses or systems to support growth"
+      ],
+      "plausible_concerning_explanations": [
+        "Running costs were recorded as assets"
+      ],
+      "severity": "medium",
+      "follow_up_question": "What are the five largest additions, and what is the policy for capitalizing costs?"
+    },
+    {
+      "flag_ref": "F11",
+      "plain_english": "Debt to equity rose from 0.21 to 0.40 in 2015.",
+      "plausible_benign_explanations": [
+        "A planned use of debt to fund growth"
+      ],
+      "plausible_concerning_explanations": [
+        "Less room to absorb a weak year"
+      ],
+      "severity": "low",
+      "follow_up_question": "What debt level does management treat as its limit?"
+    },
+    {
+      "flag_ref": "F12",
+      "plain_english": "Operating cash flow recovered to 304,487 in 2016.",
+      "plausible_benign_explanations": [
+        "Inventory growth slowed and collections improved"
+      ],
+      "plausible_concerning_explanations": [
+        "Part of the recovery came from unpaid suppliers (see F02)"
+      ],
+      "severity": "medium",
+      "follow_up_question": "What would 2016 operating cash flow be if payables had grown in line with costs?"
+    },
+    {
+      "flag_ref": "F13",
+      "plain_english": "Cash fell 78% in 2015, from 593,175 to 129,852.",
+      "plausible_benign_explanations": [
+        "Cash was spent on acquisitions and capital projects"
+      ],
+      "plausible_concerning_explanations": [
+        "Operations did not fund the spending"
+      ],
+      "severity": "medium",
+      "follow_up_question": "What is the minimum cash balance the business needs?"
+    },
+    {
+      "flag_ref": "F14",
+      "plain_english": "Property, plant and equipment rose 76% in 2015.",
+      "plausible_benign_explanations": [
+        "It follows the higher capital spending in F10"
+      ],
+      "plausible_concerning_explanations": [
+        "Costs were capitalized too freely"
+      ],
+      "severity": "low",
+      "follow_up_question": "How do additions reconcile to capital spending in the cash flow statement?"
+    },
+    {
+      "flag_ref": "F15",
+      "plain_english": "Cash rose 93% in 2016, from 129,852 to 250,470.",
+      "plausible_benign_explanations": [
+        "Operating cash flow turned positive"
+      ],
+      "plausible_concerning_explanations": [
+        "New borrowing and late supplier payments supported the balance"
+      ],
+      "severity": "low",
+      "follow_up_question": "How did cash move in the first month after year end?"
+    }
+  ],
+  "overall_assessment": "Liquidity looks comfortable, with a current ratio of 2.87 in 2016, although it has fallen from 3.67 in 2014. Debt to equity roughly doubled to 0.40 in 2015 and then held steady. Earnings quality is the main concern: customers took 47.1 days to pay in 2016 against 33.1 in 2014, and the 2015 profit came with a cash outflow from operations.",
+  "top_3_priorities": [
+    "Receivables growing about twice as fast as revenue in both years (F05, F06): test year-end shipments, aging and payment terms.",
+    "The 2015 profit that did not turn into cash (F01, F08): reconcile net income to operating cash flow.",
+    "The swing in payables (F04, F02): check the 2015 cut-off, and how much of the 2016 cash recovery came from paying suppliers later (F12)."
+  ]
+}

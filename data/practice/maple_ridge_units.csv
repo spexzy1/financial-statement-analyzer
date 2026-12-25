@@ -1,0 +1,57 @@
+Maple Ridge Tools Ltd (fictional)
+Balance Sheet
+($ in millions)
+,FY24,FY23,FY22
+"Property, plant and equipment",47.100,43.900,41.200
+Goodwill,12.500,12.500,12.500
+Deferred tax,2.650,2.300,2.100
+Total non-current assets,62.250,58.700,55.800
+"Inventories, net",21.700,19.900,18.400
+"Accounts receivable, net of allowance",26.100,24.300,22.600
+Cash & cash equivalents,13.280,11.350,9.800
+Prepayments,2.200,2.050,1.900
+Total current assets,63.280,57.600,52.700
+Total assets,125.530,116.300,108.500
+Accounts payable,17.400,16.200,15.300
+Notes payable to banks,3.000,3.500,4.000
+Accruals,6.100,5.600,5.200
+Total current liabilities,26.500,25.300,24.500
+"Long-term debt, less current portion",21.000,22.500,24.000
+Provisions,1.750,1.600,1.500
+Total non-current liabilities,22.750,24.100,25.500
+Total liabilities,49.250,49.400,50.000
+Common stock and paid-in capital,20.000,20.000,20.000
+Retained earnings,56.280,46.900,38.500
+Total shareholders' equity,76.280,66.900,58.500
+Total equity and liabilities,125.530,116.300,108.500
+
+Income Statement
+($ in thousands)
+,FY24,FY23,FY22
+Net sales,"163,100","151,900","142,000"
+Cost of goods sold,"-106,900","-99,900","-93,700"
+Gross profit,"56,200","52,000","48,300"
+Distribution costs,"-16,200","-15,100","-14,200"
+Administrative expenses,"-25,300","-23,800","-22,600"
+Income from operations,"14,700","13,100","11,500"
+Interest expense,"-1,450","-1,560","-1,650"
+Earnings before income taxes,"13,250","11,540","9,850"
+Provision for income taxes,"-3,180","-2,770","-2,364"
+Net earnings,"10,070","8,770","7,486"
+
+Cash Flow Statement
+($ in thousands)
+,FY24,FY23,FY22
+Net earnings,"10,070","8,770","7,486"
+Depreciation,"4,400","4,100","3,900"
+Movement in working capital,"-2,250","-2,150","1,100"
+Net cash from operating activities,"12,220","10,720","12,486"
+"Purchase of property, plant and equipment","-7,600","-6,800","-6,300"
+Net cash used in investing activities,"-7,600","-6,800","-6,300"
+Repayment of loans,"-2,000","-2,000","-2,000"
+Dividends paid,-690,-370,"-2,486"
+Net cash used in financing activities,"-2,690","-2,370","-4,486"
+Net increase in cash,"1,930","1,550","1,700"
+Cash at beginning of year,"11,350","9,800","8,100"
+Cash at end of year,"13,280","11,350","9,800"
+

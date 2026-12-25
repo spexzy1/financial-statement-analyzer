@@ -1,0 +1,25 @@
+ROUND 1: swing, divergence and margin thresholds
+Rule: catch the most disguised entries, with at most 5 flags to review per company-year.
+Settings tried: 324. Within the limit: 165. Best first:
+caught  flags/yr  swing%  share  gap%  excess  margin  opex
+ 63.3%     4.75  0.350  0.020  0.200  0.010  0.030  0.020
+ 63.3%     4.86  0.350  0.020  0.200  0.010  0.020  0.020
+ 62.5%     4.31  0.500  0.020  0.200  0.010  0.030  0.020
+ 62.5%     4.42  0.500  0.020  0.200  0.010  0.020  0.020
+ 62.5%     4.69  0.350  0.020  0.200  0.010  0.030  0.040
+ 62.5%     4.69  0.350  0.020  0.200  0.020  0.030  0.020
+ 62.5%     4.72  0.350  0.020  0.200  0.010  0.030  0.030
+ 62.5%     4.81  0.350  0.020  0.200  0.010  0.020  0.040
+
+ROUND 2: after adding the debt_shift and unexplained_cash checks
+Rule: catch the most disguised entries, with at most 5 flags to review per company-year.
+Settings tried: 320. Within the limit: 300. Best first:
+caught  flags/yr  swing   gap    excess  opex   debt   cash
+ 71.1%     5.00  0.350  0.200  0.010  0.020  0.050  0.050
+ 70.3%     4.56  0.500  0.200  0.010  0.020  0.050  0.050
+ 70.3%     4.64  0.500  0.200  0.010  0.020  0.050  0.030
+ 70.3%     4.97  0.350  0.200  0.010  0.030  0.050  0.050
+ 69.5%     4.53  0.500  0.200  0.010  0.030  0.050  0.050
+ 69.5%     4.61  0.500  0.200  0.010  0.030  0.050  0.030
+ 69.5%     4.92  0.350  0.200  0.010  0.020  0.050  0.100
+ 69.5%     4.94  0.350  0.200  0.020  0.020  0.050  0.050

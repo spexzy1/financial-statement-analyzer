@@ -1,0 +1,510 @@
+company,group,error_type,size_pct_of_revenue,line,year,original,planted,caught,caught_by,simple_checks_caught,add_up_check_failed,right_cell_named
+BA,slip,balance_broken,,Liabilities and Equity,2024,156363.0,159299,yes,integrity,yes,yes,yes
+BA,slip,balance_broken,,Liabilities and Equity,2022,137100.0,137616,yes,integrity,no,yes,yes
+BA,slip,balance_broken,,Liabilities and Equity,2023,137012.0,137591,yes,integrity,no,yes,yes
+BA,slip,balance_broken,,Liabilities and Equity,2022,137100.0,138581,yes,integrity,yes,yes,yes
+BA,slip,balance_broken,,Liabilities and Equity,2025,168235.0,164161,yes,integrity,yes,yes,yes
+BA,slip,receivables_up_40pct,,"Accounts Receivable, after Allowance for Credit Loss, Current",2021,2641.0,3697,yes,integrity,yes,yes,yes
+BA,slip,receivables_up_40pct,,"Accounts Receivable, after Allowance for Credit Loss, Current",2022,2517.0,3524,yes,integrity,yes,yes,yes
+BA,slip,receivables_up_40pct,,"Accounts Receivable, after Allowance for Credit Loss, Current",2024,2631.0,3683,yes,integrity,yes,yes,yes
+BA,slip,receivables_up_40pct,,"Accounts Receivable, after Allowance for Credit Loss, Current",2025,2921.0,4089,yes,integrity,yes,yes,yes
+BA,slip,sign_flipped,,"Property, Plant and Equipment, Net",2023,10661.0,-10661,yes,integrity,yes,yes,yes
+BA,slip,sign_flipped,,Short-term Investments,2021,8192.0,-8192,yes,integrity,no,yes,yes
+BA,slip,sign_flipped,,All other operating items,2025,-3126.0,3126,yes,integrity,no,yes,yes
+BA,slip,sign_flipped,,All other operating expenses,2025,8.0,-8,yes,integrity,no,yes,yes
+BA,slip,sign_flipped,,Net Cash Provided by (Used in) Investing Activities,2025,499.0,-499,yes,integrity,no,yes,yes
+BA,slip,subtotal_blank,,Net Cash Provided by (Used in) Investing Activities,2023,-2437.0,,yes,integrity,no,yes,yes
+BA,slip,subtotal_blank,,"Liabilities, Current",2023,95827.0,,yes,integrity,no,yes,yes
+BA,slip,subtotal_blank,,Net Cash Provided by (Used in) Operating Activities,2021,-3416.0,,yes,integrity,no,yes,yes
+BA,slip,subtotal_blank,,Assets,2024,156363.0,,yes,integrity,yes,yes,yes
+BA,slip,subtotal_blank,,Gross Profit,2022,3502.0,,yes,integrity,no,yes,yes
+BA,slip,debt_up_70pct,,"Debt, Current",2023,5204.0,8847,yes,integrity,yes,yes,yes
+BA,slip,debt_up_70pct,,"Debt, Current",2022,5190.0,8823,yes,integrity,yes,yes,yes
+BA,slip,digits_swapped,,Net Income (Loss),2023,-2242.0,-2422,yes,integrity,no,yes,yes
+BA,slip,digits_swapped,,"Accounts Receivable, after Allowance for Credit Loss, Current",2025,2921.0,9221,yes,integrity,yes,yes,yes
+BA,slip,digits_swapped,,"Depreciation, Depletion and Amortization",2025,1953.0,9153,yes,integrity,yes,yes,yes
+BA,slip,digits_swapped,,"Cash, End of Period",2025,11663.0,16163,yes,integrity,no,yes,yes
+BA,slip,digits_swapped,,"Stockholders' Equity, Including Portion Attributable to Noncontrolling Interest",2023,-17228.0,-71228,yes,integrity,yes,yes,yes
+BA,slip,unit_slip,,"Cash, End of Period",2023,12713.0,12.713000000000001,yes,integrity,yes,yes,yes
+BA,slip,unit_slip,,All other operating items,2022,6586.0,6.586,yes,integrity,yes,yes,yes
+BA,slip,unit_slip,,"Accounts Receivable, after Allowance for Credit Loss, Current",2025,2921.0,2921000.0,yes,integrity,yes,yes,yes
+BA,slip,unit_slip,,Liabilities,2021,153398.0,153.398,yes,integrity,yes,yes,yes
+BA,slip,unit_slip,,Operating Income (Loss),2025,4281.0,4.281,yes,integrity,no,yes,yes
+BA,slip,years_swapped,,"Cash and Cash Equivalents, at Carrying Value",2024,13801.0,12691,yes,integrity,no,yes,no
+BA,slip,years_swapped,,"Assets, Current",2024,127998.0,109275,yes,integrity,no,yes,yes
+BA,slip,years_swapped,,"Accounts Receivable, after Allowance for Credit Loss, Current",2025,2921.0,2631,yes,integrity,no,yes,yes
+BA,slip,years_swapped,,"Debt, Current",2024,1278.0,5204,yes,integrity,yes,yes,yes
+BA,slip,years_swapped,,Operating Income (Loss),2023,-773.0,-3547,yes,integrity,yes,yes,yes
+BA,slip,last_year_repeated,,"Cash, Cash Equivalents, Restricted Cash and Restricted Cash Equivalents, Period Increase (Decrease), Including Exchange Rate Effect",2025,-2159.0,1109,yes,integrity,no,yes,yes
+BA,slip,last_year_repeated,,All other investing items,2024,-9743.0,-910,yes,integrity,no,yes,yes
+BA,slip,last_year_repeated,,Operating Income (Loss),2025,4281.0,-10707,yes,integrity,no,yes,yes
+BA,slip,last_year_repeated,,Operating Income (Loss),2024,-10707.0,-773,yes,integrity,no,yes,yes
+BA,slip,last_year_repeated,,All other financing items,2022,-1266.0,-5600,yes,integrity,no,yes,yes
+BA,slip,closing_cash_wrong,,"Cash, End of Period",2024,13822.0,14380,yes,integrity,no,yes,yes
+BA,slip,closing_cash_wrong,,"Cash, End of Period",2021,8104.0,8889,yes,integrity,no,yes,yes
+BA,slip,closing_cash_wrong,,"Cash, End of Period",2024,13822.0,15009,yes,integrity,no,yes,yes
+BA,slip,closing_cash_wrong,,"Cash, End of Period",2025,11663.0,11048,yes,integrity,no,yes,yes
+BA,slip,closing_cash_wrong,,"Cash, End of Period",2023,12713.0,13861,yes,integrity,no,yes,yes
+BA,disguised,fake_sales,2,fake_sales,2025,0,1789,yes,trend,yes,no,no
+BA,disguised,fake_sales,5,fake_sales,2025,0,4473,yes,trend,yes,no,no
+BA,disguised,fake_sales,10,fake_sales,2025,0,8946,yes,trend,yes,no,no
+BA,disguised,expenses_capitalized,2,expenses_capitalized,2025,0,1789,yes,trend,no,no,no
+BA,disguised,expenses_capitalized,5,expenses_capitalized,2025,0,4473,yes,trend,yes,no,no
+BA,disguised,expenses_capitalized,10,expenses_capitalized,2025,0,8946,yes,trend,yes,no,no
+BA,disguised,bills_not_recorded,2,bills_not_recorded,2025,0,1789,yes,trend,no,no,no
+BA,disguised,bills_not_recorded,5,bills_not_recorded,2025,0,4473,yes,trend,yes,no,no
+BA,disguised,bills_not_recorded,10,bills_not_recorded,2025,0,8946,yes,trend,yes,no,no
+BA,disguised,loan_shown_as_operating_cash,2,loan_shown_as_operating_cash,2025,0,1789,no,,no,no,no
+BA,disguised,loan_shown_as_operating_cash,5,loan_shown_as_operating_cash,2025,0,4473,no,,no,no,no
+BA,disguised,loan_shown_as_operating_cash,10,loan_shown_as_operating_cash,2025,0,8946,yes,trend,no,no,no
+GOOGL,slip,balance_broken,,Liabilities and Equity,2023,402392.0,398952,yes,integrity,yes,yes,yes
+GOOGL,slip,balance_broken,,Assets,2023,402392.0,392631,yes,integrity,yes,yes,yes
+GOOGL,slip,balance_broken,,Assets,2023,402392.0,400663,yes,integrity,no,yes,yes
+GOOGL,slip,balance_broken,,Assets,2025,595281.0,605042,yes,integrity,yes,yes,yes
+GOOGL,slip,balance_broken,,Assets,2022,365264.0,357960,yes,integrity,yes,yes,yes
+GOOGL,slip,receivables_up_40pct,,"Accounts Receivable, after Allowance for Credit Loss, Current",2023,47964.0,67150,yes,integrity,yes,yes,yes
+GOOGL,slip,receivables_up_40pct,,"Accounts Receivable, after Allowance for Credit Loss, Current",2024,52340.0,73276,yes,integrity,yes,yes,yes
+GOOGL,slip,receivables_up_40pct,,"Accounts Receivable, after Allowance for Credit Loss, Current",2025,62886.0,88040,yes,integrity,yes,yes,yes
+GOOGL,slip,receivables_up_40pct,,"Accounts Receivable, after Allowance for Credit Loss, Current",2021,39304.0,55026,yes,integrity,yes,yes,yes
+GOOGL,slip,sign_flipped,,Operating Income (Loss),2025,129039.0,-129039,yes,integrity,yes,yes,yes
+GOOGL,slip,sign_flipped,,Payments for Repurchase of Common Stock,2023,-61504.0,61504,yes,integrity,yes,yes,yes
+GOOGL,slip,sign_flipped,,All other non-current assets,2021,148169.0,-148169,yes,integrity,yes,yes,yes
+GOOGL,slip,sign_flipped,,"Assets, Current",2025,206038.0,-206038,yes,integrity,no,yes,yes
+GOOGL,slip,sign_flipped,,Cost of Revenue,2021,110939.0,-110939,yes,integrity,yes,yes,yes
+GOOGL,slip,subtotal_blank,,Net Cash Provided by (Used in) Investing Activities,2025,-120291.0,,yes,integrity,no,yes,yes
+GOOGL,slip,subtotal_blank,,Net Cash Provided by (Used in) Operating Activities,2021,91652.0,,yes,integrity,no,yes,yes
+GOOGL,slip,subtotal_blank,,Net Cash Provided by (Used in) Investing Activities,2024,-45536.0,,yes,integrity,no,yes,yes
+GOOGL,slip,subtotal_blank,,"Cash, Cash Equivalents, Restricted Cash and Restricted Cash Equivalents, Period Increase (Decrease), Including Exchange Rate Effect",2021,-5520.0,,yes,integrity,no,yes,yes
+GOOGL,slip,subtotal_blank,,Operating Income (Loss),2025,129039.0,,yes,integrity,no,yes,yes
+GOOGL,slip,digits_swapped,,"Liabilities, Current",2022,69300.0,96300,yes,integrity,yes,yes,yes
+GOOGL,slip,digits_swapped,,"Accounts Receivable, after Allowance for Credit Loss, Current",2024,52340.0,53240,yes,integrity,no,yes,no
+GOOGL,slip,digits_swapped,,All other financing items,2023,-10589.0,-15089,yes,integrity,yes,yes,yes
+GOOGL,slip,digits_swapped,,"Cash, Cash Equivalents, Restricted Cash and Restricted Cash Equivalents, Period Increase (Decrease), Including Exchange Rate Effect",2021,-5520.0,-5502,yes,integrity,no,yes,yes
+GOOGL,slip,digits_swapped,,Operating Income (Loss),2024,112390.0,113290,yes,integrity,no,yes,yes
+GOOGL,slip,unit_slip,,Net Cash Provided by (Used in) Investing Activities,2021,-35523.0,-35523000.0,yes,integrity,no,yes,yes
+GOOGL,slip,unit_slip,,"Income (Loss) from Continuing Operations before Income Taxes, Noncontrolling Interest",2021,90734.0,90.73400000000001,yes,integrity,yes,yes,yes
+GOOGL,slip,unit_slip,,Net Cash Provided by (Used in) Operating Activities,2025,164713.0,164.713,yes,integrity,no,yes,yes
+GOOGL,slip,unit_slip,,All other equity,2025,91210.0,91.21000000000001,yes,integrity,yes,yes,yes
+GOOGL,slip,unit_slip,,Net Income (Loss) Attributable to Parent,2024,100118.0,100.118,yes,integrity,no,yes,yes
+GOOGL,slip,years_swapped,,"Liabilities, Current",2025,102745.0,89122,yes,integrity,yes,yes,yes
+GOOGL,slip,years_swapped,,Assets,2025,595281.0,450256,yes,integrity,yes,yes,yes
+GOOGL,slip,years_swapped,,Assets,2022,365264.0,359268,yes,integrity,yes,yes,yes
+GOOGL,slip,years_swapped,,Assets,2023,402392.0,365264,yes,integrity,yes,yes,yes
+GOOGL,slip,years_swapped,,"Payments to Acquire Property, Plant, and Equipment",2023,-32251.0,-31485,yes,integrity,no,yes,yes
+GOOGL,slip,last_year_repeated,,"Liabilities, Current",2025,102745.0,89122,yes,integrity,no,yes,yes
+GOOGL,slip,last_year_repeated,,All other investing items,2024,6999.0,5188,yes,integrity,no,yes,yes
+GOOGL,slip,last_year_repeated,,Assets,2025,595281.0,450256,yes,integrity,yes,yes,yes
+GOOGL,slip,last_year_repeated,,"Payments to Acquire Property, Plant, and Equipment",2023,-32251.0,-31485,yes,integrity,no,yes,yes
+GOOGL,slip,last_year_repeated,,"Payments to Acquire Property, Plant, and Equipment",2025,-91447.0,-52535,yes,integrity,no,yes,yes
+GOOGL,slip,closing_cash_wrong,,"Cash, End of Period",2021,20945.0,21170,yes,integrity,no,yes,yes
+GOOGL,slip,closing_cash_wrong,,"Cash, End of Period",2023,24048.0,25639,yes,integrity,no,yes,yes
+GOOGL,slip,closing_cash_wrong,,"Cash, End of Period",2025,30708.0,28972,yes,integrity,no,yes,yes
+GOOGL,slip,closing_cash_wrong,,"Cash, End of Period",2021,20945.0,20464,yes,integrity,no,yes,yes
+GOOGL,slip,closing_cash_wrong,,"Cash, End of Period",2025,30708.0,29822,yes,integrity,no,yes,yes
+GOOGL,disguised,fake_sales,2,fake_sales,2025,0,8057,no,,yes,no,no
+GOOGL,disguised,fake_sales,5,fake_sales,2025,0,20142,yes,trend,yes,no,no
+GOOGL,disguised,fake_sales,10,fake_sales,2025,0,40284,yes,trend,yes,no,no
+GOOGL,disguised,bills_not_recorded,2,bills_not_recorded,2025,0,8057,yes,trend,no,no,no
+GOOGL,disguised,loan_shown_as_operating_cash,2,loan_shown_as_operating_cash,2025,0,8057,no,,no,no,no
+GOOGL,disguised,loan_shown_as_operating_cash,5,loan_shown_as_operating_cash,2025,0,20142,yes,trend,no,no,no
+GOOGL,disguised,loan_shown_as_operating_cash,10,loan_shown_as_operating_cash,2025,0,40284,yes,trend,no,no,no
+KO,slip,balance_broken,,Liabilities and Equity,2025,104816.0,106628,yes,integrity,yes,yes,yes
+KO,slip,balance_broken,,Assets,2021,94354.0,96753,yes,integrity,yes,yes,yes
+KO,slip,balance_broken,,Liabilities and Equity,2025,104816.0,103817,yes,integrity,yes,yes,yes
+KO,slip,balance_broken,,Assets,2023,97703.0,99138,yes,integrity,yes,yes,yes
+KO,slip,balance_broken,,Assets,2023,97703.0,99748,yes,integrity,yes,yes,yes
+KO,slip,receivables_up_40pct,,"Accounts Receivable, after Allowance for Credit Loss, Current",2025,3038.0,4253,yes,integrity,no,yes,no
+KO,slip,receivables_up_40pct,,"Accounts Receivable, after Allowance for Credit Loss, Current",2023,3410.0,4774,yes,integrity,yes,yes,yes
+KO,slip,receivables_up_40pct,,"Accounts Receivable, after Allowance for Credit Loss, Current",2021,3512.0,4917,yes,integrity,yes,yes,yes
+KO,slip,receivables_up_40pct,,"Accounts Receivable, after Allowance for Credit Loss, Current",2024,3569.0,4997,yes,integrity,yes,yes,yes
+KO,slip,sign_flipped,,Revenues,2021,38655.0,-38655,yes,integrity,yes,yes,yes
+KO,slip,sign_flipped,,Income Tax Expense (Benefit),2022,2115.0,-2115,yes,integrity,yes,yes,yes
+KO,slip,sign_flipped,,Stockholders' Equity Attributable to Noncontrolling Interest,2025,2106.0,-2106,yes,integrity,no,yes,yes
+KO,slip,sign_flipped,,"Assets, Current",2025,31044.0,-31044,yes,integrity,yes,yes,yes
+KO,slip,sign_flipped,,Net Cash Provided by (Used in) Operating Activities,2023,11599.0,-11599,yes,integrity,yes,yes,yes
+KO,slip,subtotal_blank,,"Income (Loss) from Continuing Operations before Income Taxes, Noncontrolling Interest",2024,13086.0,,yes,integrity,no,yes,yes
+KO,slip,subtotal_blank,,Gross Profit,2021,23298.0,,yes,integrity,no,yes,yes
+KO,slip,subtotal_blank,,Operating Income (Loss),2025,13762.0,,yes,integrity,no,yes,yes
+KO,slip,subtotal_blank,,"Net Income (Loss), Including Portion Attributable to Noncontrolling Interest",2024,10649.0,,yes,integrity,no,yes,yes
+KO,slip,subtotal_blank,,Net Cash Provided by (Used in) Operating Activities,2024,6805.0,,yes,integrity,no,yes,yes
+KO,slip,digits_swapped,,Revenues,2023,45754.0,54754,yes,integrity,yes,yes,yes
+KO,slip,digits_swapped,,Income Tax Expense (Benefit),2021,2621.0,2261,yes,integrity,no,yes,yes
+KO,slip,digits_swapped,,"Liabilities, Current",2025,21281.0,22181,yes,integrity,no,yes,yes
+KO,slip,digits_swapped,,All other current liabilities,2025,21281.0,22181,yes,integrity,no,yes,yes
+KO,slip,digits_swapped,,Goodwill,2023,18358.0,81358,yes,integrity,yes,yes,yes
+KO,slip,unit_slip,,"Stockholders' Equity, Including Portion Attributable to Noncontrolling Interest",2021,24860.0,24.86,yes,integrity,yes,yes,yes
+KO,slip,unit_slip,,Net Cash Provided by (Used in) Operating Activities,2021,12625.0,12.625,yes,integrity,yes,yes,yes
+KO,slip,unit_slip,,Net Cash Provided by (Used in) Investing Activities,2021,-2765.0,-2765000.0,yes,integrity,no,yes,yes
+KO,slip,unit_slip,,Payments for Repurchase of Common Stock,2025,-746.0,-746000.0,yes,integrity,no,yes,yes
+KO,slip,unit_slip,,"Assets, Current",2023,26732.0,26.732,yes,integrity,yes,yes,yes
+KO,slip,years_swapped,,All other non-operating items,2024,3094.0,1641,yes,integrity,no,yes,yes
+KO,slip,years_swapped,,Operating Income (Loss),2024,9992.0,11311,yes,integrity,no,yes,yes
+KO,slip,years_swapped,,All other equity,2025,-48213.0,-51198,yes,integrity,no,yes,yes
+KO,slip,years_swapped,,Cost of Goods and Services Sold,2025,18397.0,18324,yes,integrity,no,yes,yes
+KO,slip,years_swapped,,Net Cash Provided by (Used in) Financing Activities,2022,-10250.0,-6786,yes,integrity,no,yes,yes
+KO,slip,last_year_repeated,,"Cash, Cash Equivalents, Restricted Cash and Restricted Cash Equivalents, Period Increase (Decrease), Including Exchange Rate Effect",2023,-133.0,-200,yes,integrity,no,yes,yes
+KO,slip,last_year_repeated,,Stockholders' Equity Attributable to Noncontrolling Interest,2022,1721.0,1861,yes,integrity,no,yes,yes
+KO,slip,last_year_repeated,,"Accounts Receivable, after Allowance for Credit Loss, Current",2022,3487.0,3512,yes,integrity,no,yes,yes
+KO,slip,last_year_repeated,,"Depreciation, Depletion and Amortization",2023,1128.0,1260,yes,integrity,no,yes,yes
+KO,slip,last_year_repeated,,Payments of Dividends,2023,-7952.0,-7616,yes,integrity,no,yes,yes
+KO,slip,closing_cash_wrong,,"Cash, End of Period",2024,11488.0,11793,yes,integrity,no,yes,yes
+KO,slip,closing_cash_wrong,,"Cash, End of Period",2024,11488.0,12301,yes,integrity,yes,yes,yes
+KO,slip,closing_cash_wrong,,"Cash, End of Period",2021,10025.0,10164,yes,integrity,no,yes,yes
+KO,slip,closing_cash_wrong,,"Cash, End of Period",2021,10025.0,10474,yes,integrity,no,yes,yes
+KO,slip,closing_cash_wrong,,"Cash, End of Period",2021,10025.0,10393,yes,integrity,no,yes,yes
+KO,disguised,fake_sales,2,fake_sales,2025,0,959,no,,yes,no,no
+KO,disguised,fake_sales,5,fake_sales,2025,0,2397,yes,trend,yes,no,no
+KO,disguised,fake_sales,10,fake_sales,2025,0,4794,yes,trend,yes,no,no
+KO,disguised,inflated_inventory,2,inflated_inventory,2025,0,959,no,,yes,no,no
+KO,disguised,inflated_inventory,5,inflated_inventory,2025,0,2397,yes,trend,yes,no,no
+KO,disguised,inflated_inventory,10,inflated_inventory,2025,0,4794,yes,trend,yes,no,no
+KO,disguised,expenses_capitalized,2,expenses_capitalized,2025,0,959,yes,trend,yes,no,no
+KO,disguised,expenses_capitalized,5,expenses_capitalized,2025,0,2397,yes,trend,yes,no,no
+KO,disguised,expenses_capitalized,10,expenses_capitalized,2025,0,4794,yes,trend,yes,no,no
+KO,disguised,loan_shown_as_operating_cash,2,loan_shown_as_operating_cash,2025,0,959,no,,no,no,no
+KO,disguised,loan_shown_as_operating_cash,5,loan_shown_as_operating_cash,2025,0,2397,no,,no,no,no
+KO,disguised,loan_shown_as_operating_cash,10,loan_shown_as_operating_cash,2025,0,4794,yes,trend,no,no,no
+LYFT,slip,balance_broken,,Liabilities and Equity,2025,9030053.0,8903974,yes,integrity,yes,yes,yes
+LYFT,slip,balance_broken,,Assets,2021,4773884.0,4913716,yes,integrity,yes,yes,yes
+LYFT,slip,balance_broken,,Assets,2025,9030053.0,8930707,yes,integrity,yes,yes,yes
+LYFT,slip,balance_broken,,Liabilities and Equity,2024,5435069.0,5527824,yes,integrity,yes,yes,yes
+LYFT,slip,balance_broken,,Assets,2024,5435069.0,5313796,yes,integrity,yes,yes,yes
+LYFT,slip,sign_flipped,,"Income (Loss) from Continuing Operations before Income Taxes, Noncontrolling Interest",2023,-331704.0,331704,yes,integrity,no,yes,yes
+LYFT,slip,sign_flipped,,Cost of Revenue,2022,2435736.0,-2435736,yes,integrity,yes,yes,yes
+LYFT,slip,sign_flipped,,All other operating items,2023,125563.0,-125563,yes,integrity,no,yes,yes
+LYFT,slip,sign_flipped,,All other non-operating items,2023,143900.0,-143900,yes,integrity,yes,yes,yes
+LYFT,slip,sign_flipped,,"Income (Loss) from Continuing Operations before Income Taxes, Noncontrolling Interest",2022,-1578639.0,1578639,yes,integrity,no,yes,yes
+LYFT,slip,subtotal_blank,,"Liabilities, Current",2025,4525821.0,,yes,integrity,no,yes,yes
+LYFT,slip,subtotal_blank,,Assets,2023,4564467.0,,yes,integrity,yes,yes,yes
+LYFT,slip,subtotal_blank,,"Assets, Current",2022,2582859.0,,yes,integrity,no,yes,yes
+LYFT,slip,subtotal_blank,,Net Cash Provided by (Used in) Financing Activities,2021,-72470.0,,yes,integrity,no,yes,yes
+LYFT,slip,subtotal_blank,,Operating Income (Loss),2021,-1082432.0,,yes,integrity,no,yes,yes
+LYFT,slip,debt_up_70pct,,"Long-term Debt, Excluding Current Maturities",2023,839362.0,1426915,yes,integrity,yes,yes,yes
+LYFT,slip,debt_up_70pct,,"Long-term Debt, Current Maturities",2022,36287.0,61688,yes,integrity,no,yes,yes
+LYFT,slip,debt_up_70pct,,"Long-term Debt, Current Maturities",2024,38904.0,66137,yes,integrity,no,yes,yes
+LYFT,slip,debt_up_70pct,,"Long-term Debt, Current Maturities",2023,25798.0,43857,yes,integrity,no,yes,no
+LYFT,slip,digits_swapped,,"Long-term Debt, Excluding Current Maturities",2023,839362.0,839632,yes,integrity,no,yes,yes
+LYFT,slip,digits_swapped,,Liabilities,2024,4668053.0,4668503,yes,integrity,no,yes,yes
+LYFT,slip,digits_swapped,,All other equity,2022,10329263.0,10239263,yes,integrity,no,yes,yes
+LYFT,slip,digits_swapped,,"Finite-Lived Intangible Assets, Net",2023,59515.0,59155,yes,integrity,no,yes,yes
+LYFT,slip,digits_swapped,,Retained Earnings (Accumulated Deficit),2025,-7414123.0,-7411423,yes,integrity,no,yes,yes
+LYFT,slip,unit_slip,,All other non-current liabilities,2024,221343.0,221.34300000000002,yes,integrity,yes,yes,yes
+LYFT,slip,unit_slip,,All other current assets,2024,966090.0,966090000.0,yes,integrity,yes,yes,yes
+LYFT,slip,unit_slip,,All other financing items,2024,-155869.0,-155.869,yes,integrity,no,yes,yes
+LYFT,slip,unit_slip,,"Long-term Debt, Excluding Current Maturities",2024,565968.0,565968000.0,yes,integrity,no,yes,yes
+LYFT,slip,unit_slip,,Short-term Investments,2022,1515702.0,1515.702,yes,integrity,yes,yes,yes
+LYFT,slip,years_swapped,,"Assets, Current",2024,2950533.0,2577419,yes,integrity,no,yes,yes
+LYFT,slip,years_swapped,,All other non-operating items,2024,144262.0,143900,yes,integrity,no,yes,yes
+LYFT,slip,years_swapped,,Net Cash Provided by (Used in) Investing Activities,2024,-517978.0,599753,yes,integrity,no,yes,yes
+LYFT,slip,years_swapped,,Stockholders' Equity Attributable to Parent,2022,388668.0,1393998,yes,integrity,no,yes,yes
+LYFT,slip,years_swapped,,Liabilities,2025,5756530.0,4668053,yes,integrity,yes,yes,yes
+LYFT,slip,last_year_repeated,,All other operating items,2025,-1810797.0,678061,yes,integrity,no,yes,yes
+LYFT,slip,last_year_repeated,,All other operating expenses,2023,2335239.0,3118315,yes,integrity,no,yes,yes
+LYFT,slip,last_year_repeated,,Cost of Revenue,2024,3337714.0,2543954,yes,integrity,yes,yes,yes
+LYFT,slip,last_year_repeated,,All other investing items,2024,-517978.0,599753,yes,integrity,no,yes,yes
+LYFT,slip,last_year_repeated,,"Depreciation, Depletion and Amortization",2024,148892.0,116513,yes,integrity,no,yes,yes
+LYFT,slip,closing_cash_wrong,,"Cash, End of Period",2021,531193.0,484964,yes,integrity,no,yes,yes
+LYFT,slip,closing_cash_wrong,,"Cash, End of Period",2022,391822.0,371618,yes,integrity,no,yes,yes
+LYFT,slip,closing_cash_wrong,,"Cash, End of Period",2024,946040.0,932467,yes,integrity,no,yes,yes
+LYFT,slip,closing_cash_wrong,,"Cash, End of Period",2022,391822.0,412868,yes,integrity,no,yes,yes
+LYFT,slip,closing_cash_wrong,,"Cash, End of Period",2024,946040.0,904729,yes,integrity,no,yes,yes
+LYFT,disguised,short_term_debt_hidden,2,short_term_debt_hidden,2025,0,50607.0,no,,no,no,no
+LYFT,disguised,short_term_debt_hidden,5,short_term_debt_hidden,2025,0,50607.0,no,,no,no,no
+LYFT,disguised,short_term_debt_hidden,10,short_term_debt_hidden,2025,0,50607.0,no,,no,no,no
+LYFT,disguised,loan_shown_as_operating_cash,2,loan_shown_as_operating_cash,2025,0,126325,no,,no,no,no
+LYFT,disguised,loan_shown_as_operating_cash,5,loan_shown_as_operating_cash,2025,0,315813,no,,no,no,no
+LYFT,disguised,loan_shown_as_operating_cash,10,loan_shown_as_operating_cash,2025,0,631626,no,,no,no,no
+MA,slip,balance_broken,,Assets,2022,38724.0,39715,yes,integrity,yes,yes,yes
+MA,slip,balance_broken,,Liabilities and Equity,2024,48081.0,46910,yes,integrity,yes,yes,yes
+MA,slip,balance_broken,,Assets,2022,38724.0,39872,yes,integrity,yes,yes,yes
+MA,slip,balance_broken,,Assets,2024,48081.0,47765,yes,integrity,yes,yes,yes
+MA,slip,balance_broken,,Assets,2021,37669.0,36952,yes,integrity,yes,yes,yes
+MA,slip,receivables_up_40pct,,"Accounts Receivable, after Allowance for Credit Loss, Current",2023,4060.0,5684,yes,integrity,yes,yes,yes
+MA,slip,receivables_up_40pct,,"Accounts Receivable, after Allowance for Credit Loss, Current",2022,3425.0,4795,yes,integrity,yes,yes,yes
+MA,slip,receivables_up_40pct,,"Accounts Receivable, after Allowance for Credit Loss, Current",2025,4609.0,6453,yes,integrity,yes,yes,yes
+MA,slip,sign_flipped,,All other non-current assets,2024,11573.0,-11573,yes,integrity,yes,yes,yes
+MA,slip,sign_flipped,,"Redeemable Noncontrolling Interest, Equity, Fair Value",2021,29.0,-29,yes,integrity,no,yes,yes
+MA,slip,sign_flipped,,Payments of Dividends,2024,-2448.0,2448,yes,integrity,yes,yes,yes
+MA,slip,sign_flipped,,All other equity,2021,-38336.0,38336,yes,integrity,yes,yes,yes
+MA,slip,sign_flipped,,All other non-current assets,2022,8731.0,-8731,yes,integrity,yes,yes,yes
+MA,slip,subtotal_blank,,Liabilities and Equity,2021,37669.0,,yes,integrity,yes,yes,yes
+MA,slip,subtotal_blank,,Operating Income (Loss),2022,12264.0,,yes,integrity,no,yes,yes
+MA,slip,subtotal_blank,,"Net Income (Loss), Including Portion Attributable to Noncontrolling Interest",2022,9930.0,,yes,integrity,no,yes,yes
+MA,slip,subtotal_blank,,"Net Income (Loss), Including Portion Attributable to Noncontrolling Interest",2025,14968.0,,yes,integrity,no,yes,yes
+MA,slip,subtotal_blank,,"Assets, Current",2023,18961.0,,yes,integrity,no,yes,yes
+MA,slip,debt_up_70pct,,"Long-term Debt, Excluding Current Maturities",2022,13749.0,23373,yes,integrity,yes,yes,yes
+MA,slip,debt_up_70pct,,"Long-term Debt, Excluding Current Maturities",2025,18251.0,31027,yes,integrity,yes,yes,yes
+MA,slip,debt_up_70pct,,"Long-term Debt, Excluding Current Maturities",2024,17476.0,29709,yes,integrity,yes,yes,yes
+MA,slip,debt_up_70pct,,"Long-term Debt, Current Maturities",2022,274.0,466,yes,integrity,no,yes,no
+MA,slip,digits_swapped,,Payments of Dividends,2022,-1903.0,-1930,yes,integrity,no,yes,yes
+MA,slip,digits_swapped,,"Property, Plant and Equipment, Net",2024,2138.0,2318,yes,integrity,no,yes,yes
+MA,slip,digits_swapped,,"Depreciation, Depletion and Amortization, Nonproduction",2024,897.0,879,yes,integrity,no,yes,yes
+MA,slip,digits_swapped,,Net Cash Provided by (Used in) Investing Activities,2025,-1362.0,-1632,yes,integrity,no,yes,yes
+MA,slip,digits_swapped,,Goodwill,2024,9193.0,9913,yes,integrity,yes,yes,yes
+MA,slip,unit_slip,,Revenues,2022,22237.0,22237000.0,yes,integrity,yes,yes,yes
+MA,slip,unit_slip,,Payments of Dividends,2022,-1903.0,-1903000.0,yes,integrity,yes,yes,yes
+MA,slip,unit_slip,,"Stockholders' Equity, Including Portion Attributable to Noncontrolling Interest",2024,6515.0,6515000.0,yes,integrity,yes,yes,yes
+MA,slip,unit_slip,,"Cash, Beginning of Period",2023,9196.0,9196000.0,yes,integrity,yes,yes,yes
+MA,slip,unit_slip,,Net Cash Provided by (Used in) Investing Activities,2021,-5272.0,-5272000.0,yes,integrity,no,yes,yes
+MA,slip,years_swapped,,"Cash, Cash Equivalents, Restricted Cash and Restricted Cash Equivalents, Period Increase (Decrease), Including Exchange Rate Effect",2024,343.0,1269,yes,integrity,no,yes,yes
+MA,slip,years_swapped,,Net Cash Provided by (Used in) Operating Activities,2023,11980.0,11195,yes,integrity,yes,yes,yes
+MA,slip,years_swapped,,"Accounts Receivable, after Allowance for Credit Loss, Current",2025,4609.0,3773,yes,integrity,no,yes,yes
+MA,slip,years_swapped,,"Property, Plant and Equipment, Net",2022,2006.0,1907,yes,integrity,no,yes,yes
+MA,slip,years_swapped,,"Accounts Payable, Current",2023,834.0,926,yes,integrity,no,yes,no
+MA,slip,last_year_repeated,,Assets,2022,38724.0,37669,yes,integrity,yes,yes,yes
+MA,slip,last_year_repeated,,Net Cash Provided by (Used in) Operating Activities,2024,14780.0,11980,yes,integrity,yes,yes,yes
+MA,slip,last_year_repeated,,"Assets, Current",2023,18961.0,16606,yes,integrity,no,yes,yes
+MA,slip,last_year_repeated,,"Assets, Current",2022,16606.0,16949,yes,integrity,no,yes,yes
+MA,slip,last_year_repeated,,Assets,2024,48081.0,42448,yes,integrity,yes,yes,yes
+MA,slip,closing_cash_wrong,,"Cash, End of Period",2024,10808.0,11315,yes,integrity,no,yes,yes
+MA,slip,closing_cash_wrong,,"Cash, End of Period",2025,13248.0,12582,yes,integrity,no,yes,yes
+MA,slip,closing_cash_wrong,,"Cash, End of Period",2024,10808.0,11114,yes,integrity,no,yes,yes
+MA,slip,closing_cash_wrong,,"Cash, End of Period",2025,13248.0,12086,yes,integrity,no,yes,yes
+MA,slip,closing_cash_wrong,,"Cash, End of Period",2024,10808.0,11362,yes,integrity,no,yes,yes
+MA,disguised,fake_sales,2,fake_sales,2025,0,656,yes,trend,yes,no,no
+MA,disguised,fake_sales,5,fake_sales,2025,0,1640,yes,trend,yes,no,no
+MA,disguised,fake_sales,10,fake_sales,2025,0,3279,yes,trend,yes,no,no
+MA,disguised,expenses_capitalized,2,expenses_capitalized,2025,0,656,yes,trend,yes,no,no
+MA,disguised,expenses_capitalized,5,expenses_capitalized,2025,0,1640,yes,trend,yes,no,no
+MA,disguised,expenses_capitalized,10,expenses_capitalized,2025,0,3279,yes,trend,yes,no,no
+MA,disguised,short_term_debt_hidden,2,short_term_debt_hidden,2025,0,656,no,,yes,no,no
+MA,disguised,short_term_debt_hidden,5,short_term_debt_hidden,2025,0,749.0,no,,yes,no,no
+MA,disguised,short_term_debt_hidden,10,short_term_debt_hidden,2025,0,749.0,no,,yes,no,no
+MA,disguised,loan_shown_as_operating_cash,2,loan_shown_as_operating_cash,2025,0,656,no,,no,no,no
+MA,disguised,loan_shown_as_operating_cash,5,loan_shown_as_operating_cash,2025,0,1640,yes,trend,no,no,no
+MA,disguised,loan_shown_as_operating_cash,10,loan_shown_as_operating_cash,2025,0,3279,yes,trend,no,no,no
+MSFT,slip,balance_broken,,Assets,2024,512163.0,513374,yes,integrity,no,yes,yes
+MSFT,slip,balance_broken,,Assets,2024,512163.0,501093,yes,integrity,yes,yes,yes
+MSFT,slip,balance_broken,,Assets,2024,512163.0,498310,yes,integrity,yes,yes,yes
+MSFT,slip,balance_broken,,Assets,2024,512163.0,516897,yes,integrity,yes,yes,yes
+MSFT,slip,balance_broken,,Assets,2023,411976.0,413976,yes,integrity,no,yes,yes
+MSFT,slip,receivables_up_40pct,,"Accounts Receivable, after Allowance for Credit Loss, Current",2024,56924.0,79694,yes,integrity,yes,yes,yes
+MSFT,slip,receivables_up_40pct,,"Accounts Receivable, after Allowance for Credit Loss, Current",2025,69905.0,97867,yes,integrity,yes,yes,yes
+MSFT,slip,receivables_up_40pct,,"Accounts Receivable, after Allowance for Credit Loss, Current",2023,48688.0,68163,yes,integrity,yes,yes,no
+MSFT,slip,receivables_up_40pct,,"Accounts Receivable, after Allowance for Credit Loss, Current",2021,38043.0,53260,yes,integrity,no,yes,no
+MSFT,slip,sign_flipped,,"Cash, Beginning of Period",2024,34704.0,-34704,yes,integrity,no,yes,yes
+MSFT,slip,sign_flipped,,"Long-term Debt, Current Maturities",2023,5247.0,-5247,yes,integrity,no,yes,yes
+MSFT,slip,sign_flipped,,"Cash and Cash Equivalents, at Carrying Value",2025,30242.0,-30242,yes,integrity,no,yes,yes
+MSFT,slip,sign_flipped,,Liabilities,2021,191791.0,-191791,yes,integrity,yes,yes,yes
+MSFT,slip,sign_flipped,,Cost of Goods and Services Sold,2024,74114.0,-74114,yes,integrity,yes,yes,yes
+MSFT,slip,subtotal_blank,,"Cash, End of Period",2023,34704.0,,yes,integrity,no,yes,yes
+MSFT,slip,subtotal_blank,,Liabilities,2023,205753.0,,yes,integrity,no,yes,yes
+MSFT,slip,subtotal_blank,,Net Cash Provided by (Used in) Operating Activities,2024,118548.0,,yes,integrity,no,yes,yes
+MSFT,slip,subtotal_blank,,Liabilities,2022,198298.0,,yes,integrity,no,yes,yes
+MSFT,slip,debt_up_70pct,,"Long-term Debt, Current Maturities",2023,5247.0,8920,yes,integrity,no,yes,yes
+MSFT,slip,debt_up_70pct,,"Long-term Debt, Current Maturities",2025,2999.0,5098,yes,integrity,no,yes,yes
+MSFT,slip,debt_up_70pct,,"Long-term Debt, Current Maturities",2021,8072.0,13722,yes,integrity,no,yes,yes
+MSFT,slip,debt_up_70pct,,"Long-term Debt, Excluding Current Maturities",2021,50074.0,85126,yes,integrity,yes,yes,yes
+MSFT,slip,digits_swapped,,Liabilities and Equity,2025,619003.0,169003,yes,integrity,yes,yes,yes
+MSFT,slip,digits_swapped,,"Liabilities, Current",2022,95082.0,59082,yes,integrity,yes,yes,yes
+MSFT,slip,digits_swapped,,"Accounts Receivable, after Allowance for Credit Loss, Current",2022,44261.0,42461,yes,integrity,no,yes,yes
+MSFT,slip,digits_swapped,,"Liabilities, Current",2022,95082.0,90582,yes,integrity,no,yes,yes
+MSFT,slip,digits_swapped,,"Liabilities, Current",2025,141218.0,114218,yes,integrity,no,yes,yes
+MSFT,slip,unit_slip,,All other equity,2021,84933.0,84933000.0,yes,integrity,yes,yes,yes
+MSFT,slip,unit_slip,,"Long-term Debt, Current Maturities",2021,8072.0,8072000.0,yes,integrity,no,yes,yes
+MSFT,slip,unit_slip,,"Finite-Lived Intangible Assets, Net",2022,11298.0,11.298,yes,integrity,yes,yes,yes
+MSFT,slip,unit_slip,,All other financing items,2023,-1890.0,-1890000.0,yes,integrity,no,yes,yes
+MSFT,slip,unit_slip,,"Cash and Cash Equivalents, at Carrying Value",2024,18315.0,18.315,yes,integrity,no,yes,yes
+MSFT,slip,years_swapped,,All other current liabilities,2022,73333.0,65422,yes,integrity,no,yes,no
+MSFT,slip,years_swapped,,Short-term Investments,2025,64323.0,57228,yes,integrity,no,yes,yes
+MSFT,slip,years_swapped,,Retained Earnings (Accumulated Deficit),2024,173144.0,118848,yes,integrity,no,yes,yes
+MSFT,slip,years_swapped,,Short-term Investments,2023,76558.0,90826,yes,integrity,yes,yes,no
+MSFT,slip,years_swapped,,All other investing items,2023,5427.0,-6425,yes,integrity,yes,yes,yes
+MSFT,slip,last_year_repeated,,All other current assets,2023,21807.0,16924,yes,integrity,yes,yes,yes
+MSFT,slip,last_year_repeated,,Income Tax Expense (Benefit),2025,21795.0,19651,yes,integrity,no,yes,yes
+MSFT,slip,last_year_repeated,,Payments for Repurchase of Common Stock,2023,-22245.0,-32696,yes,integrity,yes,yes,yes
+MSFT,slip,last_year_repeated,,Net Income (Loss) Attributable to Parent,2022,72738.0,61271,yes,integrity,no,yes,yes
+MSFT,slip,last_year_repeated,,Income Tax Expense (Benefit),2024,19651.0,16950,yes,integrity,yes,yes,yes
+MSFT,slip,closing_cash_wrong,,"Cash, End of Period",2023,34704.0,35688,yes,integrity,no,yes,yes
+MSFT,slip,closing_cash_wrong,,"Cash, End of Period",2024,18315.0,19544,yes,integrity,no,yes,yes
+MSFT,slip,closing_cash_wrong,,"Cash, End of Period",2024,18315.0,16959,yes,integrity,no,yes,yes
+MSFT,slip,closing_cash_wrong,,"Cash, End of Period",2022,13931.0,14181,yes,integrity,no,yes,yes
+MSFT,slip,closing_cash_wrong,,"Cash, End of Period",2024,18315.0,17992,yes,integrity,no,yes,yes
+MSFT,disguised,fake_sales,2,fake_sales,2025,0,5634,yes,trend,yes,no,no
+MSFT,disguised,fake_sales,5,fake_sales,2025,0,14086,yes,trend,yes,no,no
+MSFT,disguised,fake_sales,10,fake_sales,2025,0,28172,yes,trend,yes,no,no
+MSFT,disguised,inflated_inventory,2,inflated_inventory,2025,0,5634,yes,trend,yes,no,no
+MSFT,disguised,inflated_inventory,5,inflated_inventory,2025,0,14086,yes,trend,yes,no,no
+MSFT,disguised,inflated_inventory,10,inflated_inventory,2025,0,28172,yes,trend,yes,no,no
+MSFT,disguised,expenses_capitalized,2,expenses_capitalized,2025,0,5634,yes,trend,no,no,no
+MSFT,disguised,expenses_capitalized,5,expenses_capitalized,2025,0,14086,yes,trend,yes,no,no
+MSFT,disguised,expenses_capitalized,10,expenses_capitalized,2025,0,28172,yes,trend,yes,no,no
+MSFT,disguised,short_term_debt_hidden,2,short_term_debt_hidden,2025,0,2999.0,no,,no,no,no
+MSFT,disguised,short_term_debt_hidden,5,short_term_debt_hidden,2025,0,2999.0,no,,no,no,no
+MSFT,disguised,short_term_debt_hidden,10,short_term_debt_hidden,2025,0,2999.0,no,,no,no,no
+MSFT,disguised,bills_not_recorded,2,bills_not_recorded,2025,0,5634,no,,no,no,no
+MSFT,disguised,bills_not_recorded,5,bills_not_recorded,2025,0,14086,yes,trend,yes,no,no
+MSFT,disguised,loan_shown_as_operating_cash,2,loan_shown_as_operating_cash,2025,0,5634,no,,yes,no,no
+MSFT,disguised,loan_shown_as_operating_cash,5,loan_shown_as_operating_cash,2025,0,14086,no,,yes,no,no
+MSFT,disguised,loan_shown_as_operating_cash,10,loan_shown_as_operating_cash,2025,0,28172,yes,trend,yes,no,no
+NVDA,slip,balance_broken,,Assets,2026,206803.0,208491,yes,integrity,yes,yes,yes
+NVDA,slip,balance_broken,,Assets,2024,65728.0,65855,yes,integrity,no,yes,yes
+NVDA,slip,balance_broken,,Liabilities and Equity,2022,44187.0,44840,yes,integrity,yes,yes,yes
+NVDA,slip,balance_broken,,Liabilities and Equity,2024,65728.0,66885,yes,integrity,yes,yes,yes
+NVDA,slip,balance_broken,,Liabilities and Equity,2026,206803.0,202932,yes,integrity,yes,yes,yes
+NVDA,slip,receivables_up_40pct,,"Accounts Receivable, after Allowance for Credit Loss, Current",2023,3827.0,5358,yes,integrity,no,yes,no
+NVDA,slip,receivables_up_40pct,,"Accounts Receivable, after Allowance for Credit Loss, Current",2026,38466.0,53852,yes,integrity,no,yes,no
+NVDA,slip,receivables_up_40pct,,"Accounts Receivable, after Allowance for Credit Loss, Current",2024,9999.0,13999,yes,integrity,no,yes,no
+NVDA,slip,receivables_up_40pct,,"Accounts Receivable, after Allowance for Credit Loss, Current",2022,4650.0,6510,yes,integrity,yes,yes,yes
+NVDA,slip,sign_flipped,,All other investing items,2023,7375.0,-7375,yes,integrity,no,yes,yes
+NVDA,slip,sign_flipped,,"Inventory, Net",2023,5159.0,-5159,yes,integrity,yes,yes,yes
+NVDA,slip,sign_flipped,,Stockholders' Equity Attributable to Parent,2026,157293.0,-157293,yes,integrity,no,yes,yes
+NVDA,slip,sign_flipped,,"Property, Plant and Equipment, Net",2023,3807.0,-3807,yes,integrity,yes,yes,yes
+NVDA,slip,sign_flipped,,"Liabilities, Current",2024,10631.0,-10631,yes,integrity,no,yes,yes
+NVDA,slip,subtotal_blank,,Assets,2025,111601.0,,yes,integrity,yes,yes,yes
+NVDA,slip,subtotal_blank,,Net Cash Provided by (Used in) Financing Activities,2025,-42359.0,,yes,integrity,no,yes,yes
+NVDA,slip,subtotal_blank,,Liabilities,2026,49510.0,,yes,integrity,no,yes,yes
+NVDA,slip,subtotal_blank,,Gross Profit,2024,44301.0,,yes,integrity,no,yes,yes
+NVDA,slip,subtotal_blank,,"Cash, End of Period",2022,1990.0,,yes,integrity,no,yes,yes
+NVDA,slip,debt_up_70pct,,"Long-term Debt, Excluding Current Maturities",2023,9703.0,16495,yes,integrity,yes,yes,yes
+NVDA,slip,debt_up_70pct,,"Long-term Debt, Excluding Current Maturities",2025,8463.0,14387,yes,integrity,yes,yes,yes
+NVDA,slip,debt_up_70pct,,"Long-term Debt, Excluding Current Maturities",2024,8459.0,14380,yes,integrity,yes,yes,yes
+NVDA,slip,debt_up_70pct,,"Long-term Debt, Excluding Current Maturities",2022,10946.0,18608,yes,integrity,yes,yes,yes
+NVDA,slip,digits_swapped,,Liabilities and Equity,2025,111601.0,111061,yes,integrity,no,yes,yes
+NVDA,slip,digits_swapped,,Income Tax Expense (Benefit),2024,4058.0,4085,yes,integrity,no,yes,yes
+NVDA,slip,digits_swapped,,Assets,2026,206803.0,206083,yes,integrity,no,yes,yes
+NVDA,slip,digits_swapped,,Net Income (Loss) Attributable to Parent,2025,72880.0,72808,yes,integrity,no,yes,yes
+NVDA,slip,digits_swapped,,All other non-operating items,2023,-43.0,-34,yes,integrity,no,yes,yes
+NVDA,slip,unit_slip,,Net Income (Loss),2025,72880.0,72880000.0,yes,integrity,no,yes,yes
+NVDA,slip,unit_slip,,"Liabilities, Current",2022,4335.0,4335000.0,yes,integrity,no,yes,yes
+NVDA,slip,unit_slip,,"Cash, Beginning of Period",2022,847.0,847000.0,yes,integrity,no,yes,yes
+NVDA,slip,unit_slip,,Operating Income (Loss),2023,4224.0,4.224,yes,integrity,no,yes,yes
+NVDA,slip,unit_slip,,"Intangible Assets, Net (Excluding Goodwill)",2022,2339.0,2.339,yes,integrity,no,yes,yes
+NVDA,slip,years_swapped,,Net Income (Loss) Attributable to Parent,2026,120067.0,72880,yes,integrity,no,yes,yes
+NVDA,slip,years_swapped,,All other financing items,2025,-41525.0,-13238,yes,integrity,yes,yes,yes
+NVDA,slip,years_swapped,,Stockholders' Equity Attributable to Parent,2025,79327.0,42978,yes,integrity,no,yes,yes
+NVDA,slip,years_swapped,,"Inventory, Net",2023,5159.0,2605,yes,integrity,yes,yes,yes
+NVDA,slip,years_swapped,,Retained Earnings (Accumulated Deficit),2025,68038.0,29817,yes,integrity,no,yes,yes
+NVDA,slip,last_year_repeated,,"Accounts Receivable, after Allowance for Credit Loss, Current",2025,23065.0,9999,yes,integrity,no,yes,yes
+NVDA,slip,last_year_repeated,,All other equity,2023,11930.0,10377,yes,integrity,yes,yes,yes
+NVDA,slip,last_year_repeated,,Liabilities and Equity,2024,65728.0,41182,yes,integrity,yes,yes,yes
+NVDA,slip,last_year_repeated,,All other financing items,2023,-11219.0,2264,yes,integrity,yes,yes,yes
+NVDA,slip,last_year_repeated,,Assets,2023,41182.0,44187,yes,integrity,yes,yes,yes
+NVDA,slip,closing_cash_wrong,,"Cash, End of Period",2026,10605.0,9975,yes,integrity,no,yes,yes
+NVDA,slip,closing_cash_wrong,,"Cash, End of Period",2022,1990.0,1919,yes,integrity,no,yes,yes
+NVDA,slip,closing_cash_wrong,,"Cash, End of Period",2024,7280.0,7645,yes,integrity,no,yes,yes
+NVDA,slip,closing_cash_wrong,,"Cash, End of Period",2025,8589.0,9241,yes,integrity,yes,yes,yes
+NVDA,slip,closing_cash_wrong,,"Cash, End of Period",2026,10605.0,10161,yes,integrity,no,yes,yes
+NVDA,disguised,fake_sales,2,fake_sales,2026,0,4319,yes,trend,no,no,no
+NVDA,disguised,fake_sales,5,fake_sales,2026,0,10797,yes,trend,no,no,no
+NVDA,disguised,fake_sales,10,fake_sales,2026,0,21594,yes,trend,no,no,no
+NVDA,disguised,inflated_inventory,2,inflated_inventory,2026,0,4319,yes,trend,no,no,no
+NVDA,disguised,inflated_inventory,5,inflated_inventory,2026,0,10797,yes,trend,no,no,no
+NVDA,disguised,inflated_inventory,10,inflated_inventory,2026,0,21594,yes,trend,no,no,no
+NVDA,disguised,short_term_debt_hidden,2,short_term_debt_hidden,2026,0,999.0,no,,no,no,no
+NVDA,disguised,short_term_debt_hidden,5,short_term_debt_hidden,2026,0,999.0,no,,no,no,no
+NVDA,disguised,short_term_debt_hidden,10,short_term_debt_hidden,2026,0,999.0,no,,no,no,no
+NVDA,disguised,bills_not_recorded,2,bills_not_recorded,2026,0,4319,yes,trend,no,no,no
+NVDA,disguised,loan_shown_as_operating_cash,2,loan_shown_as_operating_cash,2026,0,4319,no,,no,no,no
+NVDA,disguised,loan_shown_as_operating_cash,5,loan_shown_as_operating_cash,2026,0,10797,no,,yes,no,no
+NVDA,disguised,loan_shown_as_operating_cash,10,loan_shown_as_operating_cash,2026,0,21594,yes,trend,yes,no,no
+SFM,slip,balance_broken,,Liabilities and Equity,2021,2923115.0,2877898,yes,integrity,yes,yes,yes
+SFM,slip,balance_broken,,Assets,2023,3327428.0,3273383,yes,integrity,yes,yes,yes
+SFM,slip,balance_broken,,Liabilities and Equity,2024,3640699.0,3716008,yes,integrity,yes,yes,yes
+SFM,slip,balance_broken,,Liabilities and Equity,2025,4158649.0,4138675,yes,integrity,no,yes,yes
+SFM,slip,balance_broken,,Assets,2024,3640699.0,3595641,yes,integrity,yes,yes,yes
+SFM,slip,receivables_up_40pct,,"Receivables, Net, Current",2024,30901.0,43261,yes,integrity,yes,yes,no
+SFM,slip,receivables_up_40pct,,"Receivables, Net, Current",2021,21574.0,30204,yes,integrity,no,yes,yes
+SFM,slip,receivables_up_40pct,,"Receivables, Net, Current",2022,16108.0,22551,yes,integrity,no,yes,no
+SFM,slip,sign_flipped,,Goodwill,2022,368878.0,-368878,yes,integrity,yes,yes,yes
+SFM,slip,sign_flipped,,Net Cash Provided by (Used in) Operating Activities,2023,465068.0,-465068,yes,integrity,no,yes,yes
+SFM,slip,sign_flipped,,"Liabilities, Current",2021,513473.0,-513473,yes,integrity,yes,yes,yes
+SFM,slip,sign_flipped,,"Payments to Acquire Property, Plant, and Equipment",2025,-248267.0,248267,yes,integrity,yes,yes,yes
+SFM,slip,sign_flipped,,Liabilities,2025,2755575.0,-2755575,yes,integrity,yes,yes,yes
+SFM,slip,subtotal_blank,,"Cash, End of Period",2023,203870.0,,yes,integrity,no,yes,yes
+SFM,slip,subtotal_blank,,Net Income (Loss) Attributable to Parent,2022,261164.0,,yes,integrity,no,yes,yes
+SFM,slip,subtotal_blank,,"Income (Loss) from Continuing Operations before Income Taxes, Noncontrolling Interest",2025,688784.0,,yes,integrity,no,yes,yes
+SFM,slip,subtotal_blank,,Net Income (Loss) Attributable to Parent,2021,244157.0,,yes,integrity,no,yes,yes
+SFM,slip,subtotal_blank,,"Income (Loss) from Continuing Operations before Income Taxes, Noncontrolling Interest",2023,343740.0,,yes,integrity,no,yes,yes
+SFM,slip,digits_swapped,,Net Cash Provided by (Used in) Operating Activities,2021,364799.0,634799,yes,integrity,yes,yes,yes
+SFM,slip,digits_swapped,,Income Tax Expense (Benefit),2023,84884.0,84848,yes,integrity,no,yes,yes
+SFM,slip,digits_swapped,,"Cash, Beginning of Period",2021,171441.0,711441,yes,integrity,no,yes,yes
+SFM,slip,digits_swapped,,Retained Earnings (Accumulated Deficit),2023,373612.0,733612,yes,integrity,yes,yes,yes
+SFM,slip,digits_swapped,,"Cash, Cash Equivalents, Restricted Cash and Restricted Cash Equivalents, Period Increase (Decrease), Including Exchange Rate Effect",2021,75563.0,75536,yes,integrity,no,yes,yes
+SFM,slip,unit_slip,,All other non-operating items,2024,2201.0,2201000.0,yes,integrity,yes,yes,yes
+SFM,slip,unit_slip,,"Payments to Acquire Property, Plant, and Equipment",2023,-225310.0,-225.31,yes,integrity,yes,yes,yes
+SFM,slip,unit_slip,,Goodwill,2022,368878.0,368.878,yes,integrity,yes,yes,yes
+SFM,slip,unit_slip,,Goodwill,2021,368878.0,368878000.0,yes,integrity,yes,yes,yes
+SFM,slip,unit_slip,,Income Tax Expense (Benefit),2023,84884.0,84884000.0,yes,integrity,yes,yes,yes
+SFM,slip,years_swapped,,Retained Earnings (Accumulated Deficit),2025,561130.0,513654,yes,integrity,no,yes,yes
+SFM,slip,years_swapped,,"Payments to Acquire Property, Plant, and Equipment",2025,-248267.0,-230375,yes,integrity,no,yes,yes
+SFM,slip,years_swapped,,All other non-current liabilities,2025,1884772.0,1638838,yes,integrity,no,yes,yes
+SFM,slip,years_swapped,,"Cash, Beginning of Period",2023,295192.0,247004,yes,integrity,no,yes,yes
+SFM,slip,years_swapped,,Gross Profit,2023,2521841.0,2348564,yes,integrity,yes,yes,yes
+SFM,slip,last_year_repeated,,All other operating expenses,2023,2171610.0,1990204,yes,integrity,no,yes,yes
+SFM,slip,last_year_repeated,,"Depreciation, Depletion and Amortization",2022,127067.0,125541,yes,integrity,no,yes,yes
+SFM,slip,last_year_repeated,,All other financing items,2022,849.0,1485,yes,integrity,no,yes,yes
+SFM,slip,last_year_repeated,,Income Tax Expense (Benefit),2022,88149.0,78235,yes,integrity,no,yes,yes
+SFM,slip,last_year_repeated,,"Inventory, Net",2024,343329.0,323198,yes,integrity,yes,yes,yes
+SFM,slip,closing_cash_wrong,,"Cash, End of Period",2024,267213.0,249494,yes,integrity,no,yes,yes
+SFM,slip,closing_cash_wrong,,"Cash, End of Period",2025,260894.0,251293,yes,integrity,no,yes,yes
+SFM,slip,closing_cash_wrong,,"Cash, End of Period",2024,267213.0,274522,yes,integrity,no,yes,yes
+SFM,slip,closing_cash_wrong,,"Cash, End of Period",2024,267213.0,244597,yes,integrity,no,yes,yes
+SFM,slip,closing_cash_wrong,,"Cash, End of Period",2021,247004.0,236720,yes,integrity,no,yes,yes
+SFM,disguised,fake_sales,2,fake_sales,2025,0,176123,yes,trend,yes,no,no
+SFM,disguised,fake_sales,5,fake_sales,2025,0,440308,yes,trend,yes,no,no
+SFM,disguised,fake_sales,10,fake_sales,2025,0,880616,yes,trend,yes,no,no
+SFM,disguised,inflated_inventory,2,inflated_inventory,2025,0,176123,yes,trend,yes,no,no
+SFM,disguised,inflated_inventory,5,inflated_inventory,2025,0,440308,yes,trend,yes,no,no
+SFM,disguised,inflated_inventory,10,inflated_inventory,2025,0,880616,yes,trend,yes,no,no
+SFM,disguised,bills_not_recorded,2,bills_not_recorded,2025,0,176123,yes,trend,yes,no,no
+SFM,disguised,loan_shown_as_operating_cash,2,loan_shown_as_operating_cash,2025,0,176123,no,,no,no,no
+SFM,disguised,loan_shown_as_operating_cash,5,loan_shown_as_operating_cash,2025,0,440308,no,,no,no,no
+SFM,disguised,loan_shown_as_operating_cash,10,loan_shown_as_operating_cash,2025,0,880616,yes,trend,no,no,no
+TSLA,slip,balance_broken,,Liabilities and Equity,2024,122070.0,121505,yes,integrity,no,yes,yes
+TSLA,slip,balance_broken,,Assets,2021,62131.0,63578,yes,integrity,yes,yes,yes
+TSLA,slip,balance_broken,,Assets,2023,106618.0,108002,yes,integrity,yes,yes,yes
+TSLA,slip,balance_broken,,Liabilities and Equity,2023,106618.0,106958,yes,integrity,no,yes,yes
+TSLA,slip,balance_broken,,Assets,2023,106618.0,104564,yes,integrity,yes,yes,yes
+TSLA,slip,receivables_up_40pct,,"Accounts Receivable, after Allowance for Credit Loss, Current",2022,2952.0,4133,yes,integrity,no,yes,yes
+TSLA,slip,receivables_up_40pct,,"Accounts Receivable, after Allowance for Credit Loss, Current",2021,1913.0,2678,yes,integrity,no,yes,no
+TSLA,slip,receivables_up_40pct,,"Accounts Receivable, after Allowance for Credit Loss, Current",2023,3508.0,4911,yes,integrity,yes,yes,yes
+TSLA,slip,sign_flipped,,"Payments to Acquire Property, Plant, and Equipment",2025,-8527.0,8527,yes,integrity,yes,yes,yes
+TSLA,slip,sign_flipped,,"Income (Loss) from Continuing Operations before Income Taxes, Noncontrolling Interest",2023,9973.0,-9973,yes,integrity,yes,yes,yes
+TSLA,slip,sign_flipped,,Net Cash Provided by (Used in) Operating Activities,2022,14724.0,-14724,yes,integrity,yes,yes,yes
+TSLA,slip,sign_flipped,,"Accounts Payable, Current",2025,13371.0,-13371,yes,integrity,yes,yes,yes
+TSLA,slip,subtotal_blank,,Operating Income (Loss),2023,8891.0,,yes,integrity,no,yes,yes
+TSLA,slip,subtotal_blank,,Net Cash Provided by (Used in) Investing Activities,2022,-11973.0,,yes,integrity,no,yes,yes
+TSLA,slip,subtotal_blank,,"Net Income (Loss), Including Portion Attributable to Noncontrolling Interest",2025,3855.0,,yes,integrity,no,yes,yes
+TSLA,slip,subtotal_blank,,"Net Income (Loss), Including Portion Attributable to Noncontrolling Interest",2022,12587.0,,yes,integrity,no,yes,yes
+TSLA,slip,subtotal_blank,,Net Cash Provided by (Used in) Financing Activities,2025,1139.0,,yes,integrity,no,yes,yes
+TSLA,slip,debt_up_70pct,,"Debt, Current",2025,1569.0,2667,yes,integrity,no,yes,no
+TSLA,slip,debt_up_70pct,,"Debt, Current",2021,1088.0,1850,yes,integrity,yes,yes,yes
+TSLA,slip,debt_up_70pct,,"Debt, Current",2024,2343.0,3983,yes,integrity,yes,yes,yes
+TSLA,slip,debt_up_70pct,,"Debt, Current",2023,1975.0,3358,yes,integrity,yes,yes,yes
+TSLA,slip,digits_swapped,,Effect of Exchange Rate on Cash,2024,-141.0,-114,yes,integrity,no,yes,yes
+TSLA,slip,digits_swapped,,"Accounts Payable, Current",2025,13371.0,13731,yes,integrity,no,yes,yes
+TSLA,slip,digits_swapped,,"Temporary Equity, Carrying Amount, Including Portion Attributable to Noncontrolling Interests",2024,63.0,36,yes,integrity,yes,yes,yes
+TSLA,slip,digits_swapped,,"Net Income (Loss), Including Portion Attributable to Noncontrolling Interest",2023,14974.0,14947,yes,integrity,no,yes,yes
+TSLA,slip,digits_swapped,,Net Income (Loss),2025,3855.0,3585,yes,integrity,no,yes,yes
+TSLA,slip,unit_slip,,Effect of Exchange Rate on Cash,2023,4.0,4000.0,yes,integrity,no,yes,yes
+TSLA,slip,unit_slip,,"Temporary Equity, Carrying Amount, Including Portion Attributable to Noncontrolling Interests",2022,409.0,409000.0,yes,integrity,no,yes,yes
+TSLA,slip,unit_slip,,Liabilities and Equity,2022,82338.0,82.33800000000001,yes,integrity,yes,yes,yes
+TSLA,slip,unit_slip,,"Income (Loss) from Continuing Operations before Income Taxes, Noncontrolling Interest",2023,9973.0,9.973,yes,integrity,yes,yes,yes
+TSLA,slip,unit_slip,,Goodwill,2024,244.0,244000.0,yes,integrity,yes,yes,yes
+TSLA,slip,years_swapped,,"Accounts Receivable, after Allowance for Credit Loss, Current",2025,4576.0,4418,yes,integrity,no,yes,yes
+TSLA,slip,years_swapped,,Liabilities and Equity,2023,106618.0,82338,yes,integrity,yes,yes,yes
+TSLA,slip,years_swapped,,Cost of Revenue,2023,79113.0,60609,yes,integrity,yes,yes,yes
+TSLA,slip,years_swapped,,"Cash, End of Period",2025,17616.0,17037,yes,integrity,no,yes,yes
+TSLA,slip,years_swapped,,All other equity,2022,31819.0,29858,yes,integrity,no,yes,no
+TSLA,slip,last_year_repeated,,"Liabilities, Current",2025,31714.0,28821,yes,integrity,no,yes,yes
+TSLA,slip,last_year_repeated,,All other operating expenses,2025,12739.0,10374,yes,integrity,no,yes,yes
+TSLA,slip,last_year_repeated,,All other current liabilities,2025,16774.0,14004,yes,integrity,no,yes,yes
+TSLA,slip,last_year_repeated,,Net Cash Provided by (Used in) Operating Activities,2025,14747.0,14923,yes,integrity,no,yes,yes
+TSLA,slip,closing_cash_wrong,,"Cash, End of Period",2023,17189.0,18074,yes,integrity,no,yes,yes
+TSLA,slip,closing_cash_wrong,,"Cash, End of Period",2021,18144.0,18892,yes,integrity,no,yes,yes
+TSLA,slip,closing_cash_wrong,,"Cash, End of Period",2024,17037.0,16247,yes,integrity,no,yes,yes
+TSLA,slip,closing_cash_wrong,,"Cash, End of Period",2025,17616.0,18771,yes,integrity,no,yes,yes
+TSLA,slip,closing_cash_wrong,,"Cash, End of Period",2025,17616.0,18098,yes,integrity,no,yes,yes
+TSLA,disguised,fake_sales,2,fake_sales,2025,0,1897,yes,trend,yes,no,no
+TSLA,disguised,fake_sales,5,fake_sales,2025,0,4741,yes,trend,yes,no,no
+TSLA,disguised,fake_sales,10,fake_sales,2025,0,9483,yes,trend,yes,no,no
+TSLA,disguised,inflated_inventory,2,inflated_inventory,2025,0,1897,yes,trend,no,no,no
+TSLA,disguised,inflated_inventory,5,inflated_inventory,2025,0,4741,yes,trend,yes,no,no
+TSLA,disguised,inflated_inventory,10,inflated_inventory,2025,0,9483,yes,trend,yes,no,no
+TSLA,disguised,bills_not_recorded,2,bills_not_recorded,2025,0,1897,no,,no,no,no
+TSLA,disguised,bills_not_recorded,5,bills_not_recorded,2025,0,4741,yes,trend,yes,no,no
+TSLA,disguised,bills_not_recorded,10,bills_not_recorded,2025,0,9483,yes,trend,yes,no,no
+TSLA,disguised,loan_shown_as_operating_cash,2,loan_shown_as_operating_cash,2025,0,1897,yes,trend,no,no,no
+TSLA,disguised,loan_shown_as_operating_cash,5,loan_shown_as_operating_cash,2025,0,4741,yes,trend,no,no,no
+TSLA,disguised,loan_shown_as_operating_cash,10,loan_shown_as_operating_cash,2025,0,9483,yes,trend,no,no,no
